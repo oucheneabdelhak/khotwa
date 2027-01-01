@@ -2,7 +2,7 @@
 
 **Small steps, kept honestly.**
 
-Khatwa is a private, local-first life tracker built around a simple evening habit: score the day, decide what happens to anything unfinished, and carry only what still matters into tomorrow. Yearly anchors give those daily steps a direction, and the dashboard shows how the days, weeks, months and year are actually going.
+Khatwa is a private, local life tracker built around a simple evening habit: score the day, decide what happens to anything unfinished, and carry only what still matters into tomorrow. Yearly anchors give those daily steps a direction, and the dashboard shows how the days, weeks, months and year are actually going.
 
 It is a single-user local web app: a Python standard-library server serves an offline vanilla HTML/CSS/JS interface. No accounts, cloud services, telemetry, CDNs, build step or third-party Python packages are involved.
 
