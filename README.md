@@ -22,7 +22,6 @@ sudo apt install -y python3
 No `pip install` step is needed. From the project folder, launch it directly:
 
 ```bash
-cd "tracking app"
 ./app.py
 ```
 
@@ -37,7 +36,6 @@ cd "tracking app"
 Python 3 from [python.org](https://www.python.org/downloads/) or Xcode Command Line Tools works. Check with `python3 --version`, then:
 
 ```bash
-cd "/path/to/tracking app"
 ./app.py
 ```
 
@@ -50,7 +48,6 @@ If `python3` prompts you to install developer tools, run `xcode-select --install
 Install Python 3 from [python.org](https://www.python.org/downloads/) and tick **“Add python.exe to PATH”** during setup. Open PowerShell or Command Prompt in the project folder:
 
 ```powershell
-cd "C:\path\to\tracking app"
 py app.py
 ```
 
